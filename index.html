@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Pair Atelier · 2인 커미션 자료틀</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<body>
+<header class="top"><div class="brand"><span class="mark">✧</span><div><b>Pair Atelier</b><small>2인 커미션 자료틀</small></div></div><nav class="nav" aria-label="작업 모드"><button data-mode="edit" class="active">편집</button><button data-mode="preview">미리보기</button><button data-mode="decorate">꾸미기</button><button data-mode="save">저장</button></nav><span id="status" role="status">불러오는 중…</span></header>
+<main id="workspace" data-mode="edit"><aside id="editor" aria-label="편집 설정"></aside><section class="stage"><div class="stage-bar"><div><b>자료틀</b><small>이미지 클릭: 원본 / 컬러칩 클릭: 코드 복사</small></div><div class="layout-switch"><button data-layout="wide" class="active">좌우형</button><button data-layout="stack">상하형</button></div><button id="readMode">열람 모드</button></div><div id="paper"><canvas id="preview" aria-label="완성 자료틀 미리보기"></canvas></div></section></main>
+<dialog id="imageDialog"><div class="dialog-head"><b id="imageTitle">이미지 편집</b><button id="cancelImage" aria-label="닫기">닫기</button></div><div id="imageBody"></div></dialog>
+<dialog id="originalDialog"><div class="dialog-head"><b>원본 이미지</b><button id="closeOriginal">닫기</button></div><img id="original" alt="첨부 원본"></dialog>
+<div id="toast" role="status"></div><input id="importFile" type="file" accept=".json,application/json" hidden>
+</body></html>
